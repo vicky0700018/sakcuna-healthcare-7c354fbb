@@ -1,0 +1,54 @@
+{
+  "source": "https://github.com/vicky0700018/sakcuna-healthcare",
+  "capabilities": [
+    {
+      "capability": "application_code",
+      "source": "GitHub repository",
+      "outcome": "preserve_and_complete",
+      "status": "in_progress",
+      "next_action": "Import the existing components and content, then finish routes and styling integration."
+    },
+    {
+      "capability": "image_asset_pointers",
+      "source": "src/assets/*.asset.json",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "Import the asset pointers and verify every image in the running app."
+    },
+    {
+      "capability": "local_mock_content_and_enquiries",
+      "source": "src/content and src/components",
+      "outcome": "preserve_local_only",
+      "status": "pending",
+      "next_action": "Verify shared local-state updates and enquiry submission without adding a database."
+    },
+    {
+      "capability": "demo_admin_authentication",
+      "source": "src/components/AdminPages.tsx",
+      "outcome": "preserve_frontend_demo_only",
+      "status": "pending",
+      "next_action": "Verify demo login, auto-fill, dashboard navigation and logout; no external user accounts exist to migrate."
+    },
+    {
+      "capability": "database_schema_and_records",
+      "source": "inspection manifest",
+      "outcome": "not_applicable",
+      "status": "verified_absent",
+      "next_action": "None; the source uses mock data and local state only."
+    },
+    {
+      "capability": "external_providers_and_public_endpoints",
+      "source": "inspection manifest and source scan",
+      "outcome": "not_applicable",
+      "status": "verified_absent",
+      "next_action": "None detected during initial inspection; confirm during call-site review."
+    },
+    {
+      "capability": "verification",
+      "source": "repository README remaining work",
+      "outcome": "complete",
+      "status": "pending",
+      "next_action": "Resolve build errors, test public routes, admin workflows, enquiry submission, images and responsive layouts."
+    }
+  ]
+}
